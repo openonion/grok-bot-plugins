@@ -6,10 +6,6 @@
       "components": {
         "skills": [
           {
-            "name": "co-wechat",
-            "description": "Use to read or search the user's own WeChat for Mac history, locate a contact or diagnose missing local messages. 查微信聊天…"
-          },
-          {
             "name": "connectonion",
             "description": "Use when someone asks to install ConnectOnion, diagnose a missing co CLI, choose machine or project setup, or link bund…"
           }

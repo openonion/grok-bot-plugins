@@ -4,7 +4,7 @@ These skills guide an agent through the local [ConnectOnion CLI](https://github.
 
 | Plugin | Skills | Try asking |
 | --- | --- | --- |
-| [ConnectOnion](plugins/connectonion/skills/) | `connectonion`, `co-wechat` | “Check my installation without making changes.” or “Find the delivery date in my WeChat chat with Lin.” |
+| [ConnectOnion](plugins/connectonion/skills/connectonion/SKILL.md) | `connectonion` | “Check my installation without making changes.” |
 | [REM](plugins/rem/skills/rem/SKILL.md) (experimental) | `rem` | “What did we decide about the launch? Cite my existing REM pages.” |
 | [Handoff](plugins/handoff/skills/handoff/SKILL.md) (experimental) | `handoff` | “Preview this session for Alex and stop before sending.” |
 
@@ -20,7 +20,7 @@ For the [Grok Build terminal](https://docs.grok.com/build/features/skills-plugin
 
 The [Cursor marketplace manifest](.cursor-plugin/marketplace.json) lists all three plugins. Each plugin has its own `.cursor-plugin/plugin.json` and uses the same `skills/` directory as Grok Bot.
 
-For manual installation, use [project skills](https://docs.grok.com/build/agents-window/skills). Copy the individual folders inside each selected plugin's `skills/` into the target project's `.cursor/skills/`. For example, copy `plugins/connectonion/skills/co-wechat/` to `.cursor/skills/co-wechat/`. Keep each `SKILL.md` in its own folder. Open the project and choose the skill from the slash menu or ask a question below.
+For manual installation, use [project skills](https://docs.grok.com/build/agents-window/skills). Copy the individual folders inside each selected plugin's `skills/` into the target project's `.cursor/skills/`. For example, copy `plugins/connectonion/skills/connectonion/` to `.cursor/skills/connectonion/`. Keep each `SKILL.md` in its own folder. Open the project and choose the skill from the slash menu or ask a question below.
 
 ## Check the local CLI
 
@@ -38,7 +38,6 @@ The last two commands diagnose the installation and list available commands. Che
 ## Choose what to enable
 
 - **Setup** — `co init` sets up the machine identity, links bundled skills into Claude Code and Codex, starts the background Host and builds the first REM notebook. It can read sessions and connected mailboxes, include future mailboxes and schedule upkeep without prompting. Use `co init --no-rem` to skip REM setup or `co init --no-rem --no-host` to skip both services. Use `co init ./` for the current project.
-- **WeChat** — Read only your own WeChat for Mac history on macOS. Nothing is sent through WeChat. Missing local history or database access can leave gaps.
 - **REM** — Inspect existing pages first. Collection requires consent. Pages stay local, but configured models may process source material.
 - **Handoff** — A draft can include the full session and code. Remove secrets and approve the exact text and recipient before sending.
 

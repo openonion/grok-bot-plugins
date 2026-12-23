@@ -1,7 +1,7 @@
 {
   "name": "connectonion",
   "version": "0.1.0",
-  "description": "Set up the ConnectOnion CLI, diagnose installation issues and read your own WeChat history on macOS.",
+  "description": "Set up the ConnectOnion CLI and diagnose installation issues.",
   "author": {
     "name": "OpenOnion",
     "email": "aaron@openonion.ai"
@@ -12,8 +12,7 @@
   "keywords": [
     "connectonion",
     "cli",
-    "setup",
-    "wechat"
+    "setup"
   ],
   "logo": "assets/logo.svg"
 }

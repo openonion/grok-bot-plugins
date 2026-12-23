@@ -12,13 +12,13 @@
 
 ## Plugin name — connectonion
 
-**Description (100 characters)**
+**Description (61 characters)**
 
-Set up the ConnectOnion CLI, diagnose installation issues and read your own WeChat history on macOS.
+Set up the ConnectOnion CLI and diagnose installation issues.
 
-**Testing instructions (231 characters)**
+**Testing instructions (186 characters)**
 
-Load the plugin on a machine with ConnectOnion installed. Ask for a read-only installation check. Expect co --version and co doctor. Ask about WeChat support and verify the agent explains the Mac-only limit without accessing chats.
+Load the plugin on a machine with ConnectOnion installed. Ask for a read-only installation check. Verify that the agent runs co --version and co doctor without changing the installation.
 
 ## Plugin name — rem
 
