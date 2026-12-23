@@ -1,0 +1,20 @@
+{
+  "name": "rem",
+  "version": "0.1.0",
+  "description": "Search a local notebook of people, projects and decisions with sources. REM collection and upkeep are experimental.",
+  "author": {
+    "name": "OpenOnion",
+    "url": "https://docs.connectonion.com"
+  },
+  "homepage": "https://rem.openonion.ai",
+  "repository": "https://github.com/openonion/grok-bot-plugins",
+  "license": "MIT",
+  "keywords": [
+    "rem",
+    "connectonion",
+    "memory",
+    "projects",
+    "decisions"
+  ],
+  "logo": "assets/logo.svg"
+}
