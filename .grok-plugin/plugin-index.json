@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "plugins": {
+    "connectonion": {
+      "version": "0.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "co-wechat",
+            "description": "Use to read or search the user's own WeChat for Mac history, locate a contact or diagnose missing local messages. 查微信聊天…"
+          },
+          {
+            "name": "connectonion",
+            "description": "Use when someone asks to install ConnectOnion, diagnose a missing co CLI, choose machine or project setup, or link bund…"
+          }
+        ]
+      }
+    },
+    "handoff": {
+      "version": "0.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "handoff",
+            "description": "Use to transfer a Codex or Claude Code session to another person's agent, review an incoming ConnectOnion handoff or ch…"
+          }
+        ]
+      }
+    },
+    "rem": {
+      "version": "0.1.0",
+      "components": {
+        "skills": [
+          {
+            "name": "rem",
+            "description": "Use to check or set up a local ConnectOnion REM notebook or answer questions from its recorded people, projects and dec…"
+          }
+        ]
+      }
+    }
+  }
+}
