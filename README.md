@@ -18,7 +18,9 @@ For the [Grok Build terminal](https://docs.grok.com/build/features/skills-plugin
 
 ### Cursor
 
-Use [project skills](https://docs.grok.com/build/agents-window/skills). Copy the individual folders inside each selected plugin's `skills/` into the target project's `.cursor/skills/`. For example, copy `plugins/connectonion/skills/co-wechat/` to `.cursor/skills/co-wechat/`. Keep each `SKILL.md` in its own folder. Open the project and choose the skill from the slash menu or ask a question below.
+The [Cursor marketplace manifest](.cursor-plugin/marketplace.json) lists all three plugins. Each plugin has its own `.cursor-plugin/plugin.json` and uses the same `skills/` directory as Grok Bot.
+
+For manual installation, use [project skills](https://docs.grok.com/build/agents-window/skills). Copy the individual folders inside each selected plugin's `skills/` into the target project's `.cursor/skills/`. For example, copy `plugins/connectonion/skills/co-wechat/` to `.cursor/skills/co-wechat/`. Keep each `SKILL.md` in its own folder. Open the project and choose the skill from the slash menu or ask a question below.
 
 ## Check the local CLI
 

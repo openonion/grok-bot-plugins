@@ -5,6 +5,8 @@ description: Use to read or search the user's own WeChat for Mac history, locate
 
 # Read WeChat on macOS
 
+The WeChat reader is 100% local-only and read-only. It runs on the user's own macOS machine and uploads nothing to any cloud.
+
 Only use the user's own local WeChat for Mac data on their Mac. This reader cannot send messages. On another platform, explain the limitation and stop.
 
 Start with `co wechat doctor`. If access or keys are missing, report what is missing and let the owner handle setup privately. Bare `co wechat` can initiate setup before listing chats. Key setup via `co wechat key capture` or `co wechat key set` saves sensitive material. Never request keys in chat or print them.
